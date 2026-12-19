@@ -1,4 +1,4 @@
-class factory :
+class Factory :
     a = 12
 
     def hello(self):
@@ -6,5 +6,6 @@ class factory :
     print("hello how are u im getting initialised ")
 
 
-print(factory().a)
-factory().hello()
+
+obj = Factory()
+print(obj.a)
